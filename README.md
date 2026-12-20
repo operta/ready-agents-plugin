@@ -1,0 +1,23 @@
+# Ready Agents
+
+Seven ready-made agents inside your own Claude app: recipes, travel, presentations, messages and mail, social posts and ads, daily notes, and an everyday assistant. Each is a fixed set of instructions. You ask in your own words and get the result.
+
+## Try
+
+- "Plan five dinners for this week. We are two and have little time on Tuesday."
+- "Reply to this message and suggest Thursday instead: [paste the message]"
+- "Build me a ten minute talk on our new opening hours."
+
+Not working? Check the plugin is switched on in Claude, then write to admin@movent.ai.
+
+## Your data
+
+The plugin keeps the prompts in your Claude app. It sends us nothing. It holds text only: no server, no hooks, nothing downloaded while you use it. What you write in Claude goes to Anthropic under your own agreement with Anthropic.
+
+- Privacy: https://agents.movent.ai/privacy
+- Terms: https://agents.movent.ai/terms
+- Imprint: https://movent.ai/about/impressum.html
+
+## Contact
+
+Publisher: Dzan Operta. Questions and security reports: admin@movent.ai
