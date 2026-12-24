@@ -1,12 +1,12 @@
 # Ready Agents
 
-Seven ready-made agents inside your own Claude app: recipes, travel, presentations, messages and mail, social posts and ads, daily notes, and an everyday assistant. Each is a fixed set of instructions. You ask in your own words and get the result.
+Seven ready-made agents inside your own Claude app: recipes, travel, presentations, messages and mail, social posts and ads, daily notes, and an everyday assistant. Each is a fixed set of instructions that tells Claude to work like a small team: make it, review it, correct it, then hand it over. You ask in your own words. Claude can make mistakes: check the result before you use it.
 
 ## Try
 
 - "Plan five dinners for this week. We are two and have little time on Tuesday."
 - "Reply to this message and suggest Thursday instead: [paste the message]"
-- "Build me a ten minute talk on our new opening hours."
+- "Make slides for a ten minute talk on our new opening hours."
 
 Not working? Check the plugin is switched on in Claude, then write to admin@movent.ai.
 
