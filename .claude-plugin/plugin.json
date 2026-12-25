@@ -1,8 +1,8 @@
 {
   "name": "ready-agents",
   "displayName": "Ready Agents",
-  "version": "1.2.0",
-  "description": "Seven ready-made agents for everyday tasks: recipes, travel, presentations, messages, social posts, daily notes and planning your day.",
+  "version": "1.3.0",
+  "description": "Eight ready-made agents for everyday tasks: recipes, travel, presentations, messages, social posts, daily notes, your autobiography and planning your day.",
   "author": { "name": "Dzan Operta", "email": "admin@movent.ai" },
   "homepage": "https://agents.movent.ai",
   "privacyPolicyUrl": "https://agents.movent.ai/privacy",
